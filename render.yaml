@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: devops-flask-app
+    env: docker
+    repo: https://github.com/Sumanth0718/devops-project
+    branch: main
